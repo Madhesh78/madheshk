@@ -9,3 +9,4 @@ const students = [
 ];
 
 console.log(getStudentDetails(students));
+module.exports=getStudentDeatils;
